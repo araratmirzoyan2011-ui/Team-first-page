@@ -6,23 +6,20 @@ function App() {
 
   return (
     <>
-      {/* <header>
+      <header>
         <div id="h1">
-          <div className="h1">
+            <div className="h11" id='h111'></div>
             <div className="h11"></div>
             <div className="h11"></div>
-            <div className="h11"></div>
-          </div>
-          <div className="h2">
+        </div>
+        <div id="h2">
             <div className="h21"></div>
             <div className="h21"></div>
             <div className="h21"></div>
             <div className="h21"></div>
             <div className="h22"></div>
-          </div>
         </div>
-        <div id="h2"></div>
-      </header> */}
+      </header>
     </>
   )
 }
