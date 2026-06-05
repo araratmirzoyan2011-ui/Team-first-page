@@ -73,7 +73,8 @@ function App() {
             </div>
           </div>
           <div id="mas2i2">
-            <div id=""></div>
+            <i class="fa-regular fa-envelope"></i>
+            <p>Payments</p>
           </div>
         </div>
       </header>
