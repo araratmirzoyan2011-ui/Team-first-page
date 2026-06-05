@@ -48,11 +48,33 @@ function App() {
             </div>
         </div>
         <div id="h2">
-            {/* <div className="h21"></div>
-            <div className="h21"></div>
-            <div className="h21"></div>
-            <div className="h21"></div>
-            <div className="h22"></div> */}
+          <div id="mas2i1">
+            <div id="img"></div>
+            <div className="h22">
+              <p>Tariffs</p>
+            </div>
+            <div className="h22">
+              <p>Internet</p>
+            </div>
+            <div className="h22">
+              <p>Services</p>
+            </div>
+            <div className="h22">
+              <p>Roaming</p>
+            </div>
+            <div className="h22">
+              <p>Online shop</p>
+            </div>
+            <div className="h22">
+              <p>Offers</p>
+            </div>
+            <div className="h22">
+              <p>Help</p>
+            </div>
+          </div>
+          <div id="mas2i2">
+            <div id=""></div>
+          </div>
         </div>
       </header>
       
