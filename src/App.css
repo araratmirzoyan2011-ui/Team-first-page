@@ -132,3 +132,25 @@ header{
   justify-content: space-around;
 
 }
+.mas2div{
+  background-color: #2c3843;
+  display: grid;
+  grid-template-columns: auto auto;
+  border-radius: 10px;
+}
+#mas2i1i1{
+  width: 45%;
+  height: 200px;
+}
+#mas2i2i1{
+  width: 45%;
+  height: 200px;
+}
+#mas2i3i1{
+  width: 60%;
+  height: 200px;
+}
+#mas2i4i1{
+  width: 30%;
+  height: 200px;
+}

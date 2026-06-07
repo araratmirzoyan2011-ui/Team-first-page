@@ -93,10 +93,8 @@ function App() {
   ];
   return (
     <>
-    <head>
       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    </head>
-    <body>
+    
       <header>
         <div id="h1">
             <div id="mas1h">
@@ -185,7 +183,7 @@ function App() {
         {/* --- 1. ԱՌԱՆՁԻՆ ԴԻՎ ՄԻԱՅՆ ՏԵՔՍՏԵՐԻ ՀԱՄԱՐ (ՁԱԽ ԿՈՂՄ) --- */}
         <div style={{
           flex: 1, 
-          backgroundColor: '#3d5a76', 
+          backgroundColor: '#2c3843', 
           color: 'white',
           display: 'flex',
           flexDirection: 'column',
@@ -235,21 +233,24 @@ function App() {
 
       </div>
       <div id="mas2">
-        <div id="mas2i1i1">
-
+        <div id="mas2i1i1" className='mas2div'>
+          <div className="2div1"></div>
+          <div className="2div2"></div>
         </div>
-        <div id="mas2i2i1">
-
+        <div id="mas2i2i1" className='mas2div'>
+          <div className="2div1"></div>
+          <div className="2div2"></div>
         </div>
-        <div id="mas2i3i1">
-
+        <div id="mas2i3i1" className='mas2div'>
+          <div className="2div1"></div>
+          <div className="2div2"></div>
         </div>
-        <div id="mas2i4i1">
-
+        <div id="mas2i4i1" className='mas2div'>
+          <div className="2div1"></div>
+          <div className="2div2"></div>
         </div>
       </div>
         
-      </body>
     </>
   )
 }
