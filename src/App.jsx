@@ -61,23 +61,23 @@ function App() {
       bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17400318089669.png"
     },
     {
-      title: "Super Fast Internet",
-      description: "Connect your home with high-speed fiber",
-      buttonText: "Connect Now",
+      title: "Ցանկացած սմարթֆոն",
+      description: "Ձեռք բերիր լավագույն մոդելները հատուկ առաջարկով:",
+      buttonText: "Ավելին",
       bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/1778588597332.png"
     },
-    // {
-    //   title: "COSMO 4: 25% off",
-    //   description: "Home is where we are together",
-    //   buttonText: "More",
-    //   bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17551722211701.png" 
-    // },
-    // {
-    //   title: "Come to Team Place",
-    //   description: "Get your exclusive privileges today",
-    //   buttonText: "Discover",
-    //   bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17574203779594.jpeg"
-    // },
+    {
+      title: "Խաղից դուրս արագություն",
+      description: "Վայելիր գերհզոր ինտերնետի անսահմանափակ հնարավորությունները:",
+      buttonText: "Ավելին",
+      bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17551722211701.png" 
+    },
+    {
+      title: "Էլեկտրոնային Ստորագրություն",
+      description: "Ակտիվացրու Mobile ID-ն հարմար տարբերակով և կառավարիր փաստաթղթերդ առցանց:",
+      buttonText: "Ավելին",
+      bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17574203779594.jpeg"
+    },
     // {
     //   title: "Super Fast Internet",
     //   description: "Connect your home with high-speed fiber",
