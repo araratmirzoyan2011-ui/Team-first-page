@@ -10,7 +10,7 @@ header{
   z-index: 1000;
 }
 #h1{
-  background-color: #2c3843;
+  background-color: #083f58;
   display: flex;
   justify-content: space-around;
 }
@@ -34,7 +34,7 @@ header{
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: #2c3843;
+  background-color: #083f58;
   transition: 1s;
 }
 .h11:hover{
@@ -53,7 +53,7 @@ header{
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: #2c3843;
+  background-color: #083f58;
   transition: 1s;
   border-right: 1px solid gray;
 }
@@ -122,7 +122,7 @@ header{
   grid-template-columns: auto auto;
 }
 #mas2{
-  margin-top: 100px;
+  margin-top: 40px;
   margin-left: 10%;
   width: 80%;
   height: 500px;
@@ -133,10 +133,11 @@ header{
 
 }
 .mas2div{
-  background-color: #2c3843;
+  background-color: #083f58;
   display: grid;
   grid-template-columns: auto auto;
   border-radius: 10px;
+  color: white;
 }
 #mas2i1i1{
   width: 45%;
@@ -153,4 +154,38 @@ header{
 #mas2i4i1{
   width: 30%;
   height: 200px;
+}
+#mas2inkar1{
+  width: 100%;
+  height: 100%;
+  background-image: url("https://www.telecomarmenia.am/images/promo/1/16509682370213.png");
+  background-size: contain;
+  background-repeat:no-repeat ;
+}
+#mas2inkar2{
+  width: 100%;
+  height: 100%;
+  background-image: url("https://www.telecomarmenia.am/images/promo/1/1650969068409.png");
+  background-size: contain;
+  background-repeat:no-repeat ;
+}
+#mas2inkar3{
+  width: 100%;
+  height: 100%;
+  background-image: url("https://www.telecomarmenia.am/images/promo/1/16509690498367.png");
+  background-size: contain;
+  background-repeat:no-repeat ;
+}
+#mas2inkar4{
+  width: 100%;
+  height: 100%;
+  background-image: url("https://www.telecomarmenia.am/images/promo/1/16510462295535.png");
+  background-size: contain;
+  background-repeat:no-repeat ;
+}
+.div211{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
 }

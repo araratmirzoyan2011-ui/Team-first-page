@@ -183,7 +183,7 @@ function App() {
         {/* --- 1. ԱՌԱՆՁԻՆ ԴԻՎ ՄԻԱՅՆ ՏԵՔՍՏԵՐԻ ՀԱՄԱՐ (ՁԱԽ ԿՈՂՄ) --- */}
         <div style={{
           flex: 1, 
-          backgroundColor: '#2c3843', 
+          backgroundColor: '#083f58', 
           color: 'white',
           display: 'flex',
           flexDirection: 'column',
@@ -234,20 +234,23 @@ function App() {
       </div>
       <div id="mas2">
         <div id="mas2i1i1" className='mas2div'>
-          <div className="2div1"></div>
-          <div className="2div2"></div>
+          <div className="div211">
+            <h1>Mobile</h1>
+            <p >Read more</p>
+          </div>
+          <div className="2div2" id='mas2inkar1'></div>
         </div>
         <div id="mas2i2i1" className='mas2div'>
-          <div className="2div1"></div>
-          <div className="2div2"></div>
+          <div className="div211"></div>
+          <div className="2div2" id='mas2inkar2'></div>
         </div>
         <div id="mas2i3i1" className='mas2div'>
-          <div className="2div1"></div>
-          <div className="2div2"></div>
+          <div className="div211"></div>
+          <div className="2div2" id='mas2inkar3'></div>
         </div>
         <div id="mas2i4i1" className='mas2div'>
-          <div className="2div1"></div>
-          <div className="2div2"></div>
+          <div className="div211"></div>
+          <div className="2div2" id='mas2inkar4'></div>
         </div>
       </div>
         
