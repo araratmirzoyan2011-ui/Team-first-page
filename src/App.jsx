@@ -24,12 +24,12 @@ function App() {
       buttonText: "Ավելին",
       bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17784978911155.jpeg"
     },
-    // {
-    //   title: "ԿՈՍՄՈ 4` 25% զեղչով",
-    //   description: "Տունը այնտեղ է, որտեղ միասին ենք",
-    //   buttonText: "Ավելին",
-    //   bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17760603211125.png"
-    // },
+    {
+      title: "ԿՈՍՄՈ 4` 25% զեղչով",
+      description: "Տունը այնտեղ է, որտեղ միասին ենք",
+      buttonText: "Ավելին",
+      bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17760603211125.png"
+    },
     // {
     //   title: "COSMO 4: 25% off",
     //   description: "Home is where we are together",
