@@ -30,12 +30,12 @@ function App() {
       buttonText: "Ավելին",
       bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17760603211125.png"
     },
-    // {
-    //   title: "COSMO 4: 25% off",
-    //   description: "Home is where we are together",
-    //   buttonText: "More",
-    //   bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17714010168919.jpeg" 
-    // },
+    {
+      title: "Լիցքավորի՛ր առցանց",
+      description: "Կատարիր վճարումներդ My Team հավելվածի և մեր կայքի միջոցով:",
+      buttonText: "Ավելին",
+      bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17714010168919.jpeg" 
+    },
     // {
     //   title: "Come to Team Place",
     //   description: "Get your exclusive privileges today",
