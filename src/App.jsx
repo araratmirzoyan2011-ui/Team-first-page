@@ -36,12 +36,12 @@ function App() {
       buttonText: "Ավելին",
       bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17714010168919.jpeg" 
     },
-    // {
-    //   title: "Come to Team Place",
-    //   description: "Get your exclusive privileges today",
-    //   buttonText: "Discover",
-    //   bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17788264270257.jpeg"
-    // },
+    {
+      title: "Ծանոթացեք՝ ամենավերջին սերնդի iPhone",
+      description: "Նորագույն տեխնոլոգիաներն ու հզոր հնարավորությունները արդեն հասանելի են:",
+      buttonText: "Ավելին",
+      bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17788264270257.jpeg"
+    },
     // {
     //   title: "Super Fast Internet",
     //   description: "Connect your home with high-speed fiber",
