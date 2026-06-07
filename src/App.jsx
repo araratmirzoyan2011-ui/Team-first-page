@@ -84,12 +84,12 @@ function App() {
       buttonText: "Ավելին",
       bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17775254728686.png"
     },
-    // {
-    //   title: "Super Fast Internet",
-    //   description: "Connect your home with high-speed fiber",
-    //   buttonText: "Connect Now",
-    //   bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17494512279093.jpeg"
-    // }
+    {
+      title: "Be Free 3500",
+      description: "Անսահմանափակ ինտերնետ և անդադար կապ հենց քո հեռախոսում:",
+      buttonText: "Ավելին",
+      bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17494512279093.jpeg"
+    }
   ];
   return (
     <>
