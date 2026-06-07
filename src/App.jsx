@@ -1,9 +1,96 @@
 import { useState } from 'react'
 import './App.css'
+// import SimpleImageSlider from "react-simple-image-slider";
+import { Swiper, SwiperSlide } from 'swiper/react';
+import { Navigation, Pagination, Autoplay } from 'swiper/modules';
+
+import 'swiper/css';
+import 'swiper/css/navigation';
+import 'swiper/css/pagination';
 
 function App() {
   const [count, setCount] = useState(0)
 
+  const slidesData = [
+    {
+      title: "Արի՛ Team Place՝ քո արտոնությունների հետևից",
+      description: "Բացահայտիր բոլոր հատուկ առաջարկները հենց հիմա:",
+      buttonText: "Ավելին",
+      bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17786566223832.png" 
+    },
+    // {
+    //   title: "Ճիշտ պահն է Mac ձեռք բերելու համար",
+    //   description: "Բացահայտիր հատուկ պայմանները Apple-ի պաշտոնական գործընկերոջից:",
+    //   buttonText: "Ավելին",
+    //   bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17784978911155.jpeg"
+    // },
+    // {
+    //   title: "ԿՈՍՄՈ 4` 25% զեղչով",
+    //   description: "Տունը այնտեղ է, որտեղ միասին ենք",
+    //   buttonText: "Ավելին",
+    //   bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17760603211125.png"
+    // },
+    // {
+    //   title: "COSMO 4: 25% off",
+    //   description: "Home is where we are together",
+    //   buttonText: "More",
+    //   bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17714010168919.jpeg" 
+    // },
+    // {
+    //   title: "Come to Team Place",
+    //   description: "Get your exclusive privileges today",
+    //   buttonText: "Discover",
+    //   bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17788264270257.jpeg"
+    // },
+    // {
+    //   title: "Super Fast Internet",
+    //   description: "Connect your home with high-speed fiber",
+    //   buttonText: "Connect Now",
+    //   bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17788321273365.png"
+    // },
+    // {
+    //   title: "COSMO 4: 25% off",
+    //   description: "Home is where we are together",
+    //   buttonText: "More",
+    //   bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17708821913808.png" 
+    // },
+    // {
+    //   title: "Come to Team Place",
+    //   description: "Get your exclusive privileges today",
+    //   buttonText: "Discover",
+    //   bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17400318089669.png"
+    // },
+    // {
+    //   title: "Super Fast Internet",
+    //   description: "Connect your home with high-speed fiber",
+    //   buttonText: "Connect Now",
+    //   bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/1778588597332.png"
+    // },
+    // {
+    //   title: "COSMO 4: 25% off",
+    //   description: "Home is where we are together",
+    //   buttonText: "More",
+    //   bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17551722211701.png" 
+    // },
+    // {
+    //   title: "Come to Team Place",
+    //   description: "Get your exclusive privileges today",
+    //   buttonText: "Discover",
+    //   bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17574203779594.jpeg"
+    // },
+    // {
+    //   title: "Super Fast Internet",
+    //   description: "Connect your home with high-speed fiber",
+    //   buttonText: "Connect Now",
+    //   bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17775254728686.png"
+    // },
+    // {
+    //   title: "Super Fast Internet",
+    //   description: "Connect your home with high-speed fiber",
+    //   buttonText: "Connect Now",
+    //   bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17494512279093.jpeg"
+    // }
+  ];
   return (
     <>
     <head>
@@ -78,7 +165,75 @@ function App() {
           </div>
         </div>
       </header>
+      <div id="main">
       
+        <Swiper
+  modules={[Navigation, Pagination, Autoplay]}
+  spaceBetween={0}
+  slidesPerView={1}
+  navigation={true}
+  pagination={{ clickable: true }}
+  autoplay={{ delay: 4000, disableOnInteraction: false }}
+  style={{ width: "100%", height: "500px" }} // Բարձրությունը տվել ենք 500px՝ քո CSS-ի նման
+>
+  {slidesData.map((slide, index) => (
+    <SwiperSlide key={index}>
+      
+      {/* ԱՅՍՏԵՂ Է ՍԿՍՎՈՒՄ ՅՈՒՐԱՔԱՆՉՅՈՒՐ ՍԼԱՅԴԻ ՄԱԻՆ ԴԻՎԸ */}
+      <div style={{ display: 'flex', width: '100%', height: '100%' }}>
+        
+        {/* --- 1. ԱՌԱՆՁԻՆ ԴԻՎ ՄԻԱՅՆ ՏԵՔՍՏԵՐԻ ՀԱՄԱՐ (ՁԱԽ ԿՈՂՄ) --- */}
+        <div style={{
+          flex: 1, 
+          backgroundColor: '#3d5a76', 
+          color: 'white',
+          display: 'flex',
+          flexDirection: 'column',
+          justifyContent: 'center',
+          alignItems: 'flex-start',
+          paddingLeft: '10%',
+          paddingRight: '5%'
+        }}>
+          <h1 style={{ fontSize: "3.5rem", fontWeight: "bold", margin: "0 0 10px 0", color: '#e5534c' }}>
+            {slide.title}
+          </h1>
+          <p style={{ fontSize: "1.8rem", fontWeight: "300", margin: "0 0 30px 0", opacity: 0.9 }}>
+            {slide.description}
+          </p>
+          <button style={{
+            padding: "12px 40px",
+            fontSize: "1rem",
+            fontWeight: "bold",
+            color: "white",
+            backgroundColor: "#e5534c",
+            border: "none",
+            borderRadius: "25px",
+            cursor: "pointer"
+          }}>
+            {slide.buttonText}
+          </button>
+        </div>
+
+        {/* --- 2. ԱՌԱՆՁԻՆ ԴԻՎ ՄԻԱՅՆ ՆԿԱՐԻ ՀԱՄԱՐ (ԱՋ ԿՈՂՄ) --- */}
+        <div style={{
+          flex: 1, 
+          backgroundImage: `url(${slide.bgImage})`,
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+        }}>
+          {/* Այս դիվի ներսում ոչ մի տեքստ չկա, այն միայն նկարն է ցույց տալիս */}
+        </div>
+
+      </div>
+
+    </SwiperSlide>
+  ))}
+</Swiper>
+    
+  
+
+
+      </div>
         
       </body>
     </>
