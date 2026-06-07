@@ -18,12 +18,12 @@ function App() {
       buttonText: "Ավելին",
       bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17786566223832.png" 
     },
-    // {
-    //   title: "Ճիշտ պահն է Mac ձեռք բերելու համար",
-    //   description: "Բացահայտիր հատուկ պայմանները Apple-ի պաշտոնական գործընկերոջից:",
-    //   buttonText: "Ավելին",
-    //   bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17784978911155.jpeg"
-    // },
+    {
+      title: "Ճիշտ պահն է Mac ձեռք բերելու համար",
+      description: "Բացահայտիր հատուկ պայմանները Apple-ի պաշտոնական գործընկերոջից:",
+      buttonText: "Ավելին",
+      bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17784978911155.jpeg"
+    },
     // {
     //   title: "ԿՈՍՄՈ 4` 25% զեղչով",
     //   description: "Տունը այնտեղ է, որտեղ միասին ենք",
