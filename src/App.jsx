@@ -78,12 +78,12 @@ function App() {
       buttonText: "Ավելին",
       bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17574203779594.jpeg"
     },
-    // {
-    //   title: "Super Fast Internet",
-    //   description: "Connect your home with high-speed fiber",
-    //   buttonText: "Connect Now",
-    //   bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17775254728686.png"
-    // },
+    {
+      title: "ԿՈՍՄՈ",
+      description: "Առաջին ամիսն ԱՆՎՃԱՐ` առցանց միանալու դեպքում:",
+      buttonText: "Ավելին",
+      bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17775254728686.png"
+    },
     // {
     //   title: "Super Fast Internet",
     //   description: "Connect your home with high-speed fiber",
