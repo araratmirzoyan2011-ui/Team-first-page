@@ -236,20 +236,42 @@ function App() {
         <div id="mas2i1i1" className='mas2div'>
           <div className="div211">
             <h1>Mobile</h1>
-            <p >Read more</p>
+            <div className="slaq">
+              <p >Read more</p>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+            
           </div>
           <div className="2div2" id='mas2inkar1'></div>
         </div>
         <div id="mas2i2i1" className='mas2div'>
-          <div className="div211"></div>
+          <div className="div211">
+            <h1>Fixed</h1>
+            <div className="slaq">
+              <p >Read more</p>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </div>
           <div className="2div2" id='mas2inkar2'></div>
         </div>
         <div id="mas2i3i1" className='mas2div'>
-          <div className="div211"></div>
+          <div className="div211">
+            <h1>Applications</h1>
+            <div className="slaq">
+              <p >Internet and TV</p>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </div>
           <div className="2div2" id='mas2inkar3'></div>
         </div>
         <div id="mas2i4i1" className='mas2div'>
-          <div className="div211"></div>
+          <div className="div211">
+            <h1>Internet and TV</h1>
+            <div className="slaq">
+              <p >Read more</p>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </div>
           <div className="2div2" id='mas2inkar4'></div>
         </div>
       </div>
