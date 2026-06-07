@@ -60,12 +60,12 @@ function App() {
       buttonText: "Միանալ",
       bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17400318089669.png"
     },
-    // {
-    //   title: "Super Fast Internet",
-    //   description: "Connect your home with high-speed fiber",
-    //   buttonText: "Connect Now",
-    //   bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/1778588597332.png"
-    // },
+    {
+      title: "Super Fast Internet",
+      description: "Connect your home with high-speed fiber",
+      buttonText: "Connect Now",
+      bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/1778588597332.png"
+    },
     // {
     //   title: "COSMO 4: 25% off",
     //   description: "Home is where we are together",
