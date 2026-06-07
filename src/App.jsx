@@ -48,12 +48,12 @@ function App() {
       buttonText: "Ավելին",
       bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17788321273365.png"
     },
-    // { 
-    //   title: "COSMO 4: 25% off",
-    //   description: "Home is where we are together",
-    //   buttonText: "More",
-    //   bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17708821913808.png" 
-    // },
+    { 
+      title: "Ռոումինգ, որ գալիս է քեզ հետ",
+      description: "Մնա կապի մեջ աշխարհի ցանկացած կետում՝ ամենահարմար պայմաններով:",
+      buttonText: "Ավելին", 
+      bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17708821913808.png" 
+    },
     // {
     //   title: "Come to Team Place",
     //   description: "Get your exclusive privileges today",
