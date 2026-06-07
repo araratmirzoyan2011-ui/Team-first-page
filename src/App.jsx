@@ -42,13 +42,13 @@ function App() {
       buttonText: "Ավելին",
       bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17788264270257.jpeg"
     },
-    // {
-    //   title: "Super Fast Internet",
-    //   description: "Connect your home with high-speed fiber",
-    //   buttonText: "Connect Now",
-    //   bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17788321273365.png"
-    // },
-    // {
+    {
+      title: "Honor 600 Lite",
+      description: "Քո հաջողության մեկնարկը",
+      buttonText: "Ավելին",
+      bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17788321273365.png"
+    },
+    // { 
     //   title: "COSMO 4: 25% off",
     //   description: "Home is where we are together",
     //   buttonText: "More",
