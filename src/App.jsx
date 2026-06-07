@@ -54,12 +54,12 @@ function App() {
       buttonText: "Ավելին", 
       bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17708821913808.png" 
     },
-    // {
-    //   title: "Come to Team Place",
-    //   description: "Get your exclusive privileges today",
-    //   buttonText: "Discover",
-    //   bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17400318089669.png"
-    // },
+    {
+      title: "Շեյքի՛ր և Շահի՛ր",
+      description: "Բազմաթիվ նվերներ",
+      buttonText: "Միանալ",
+      bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17400318089669.png"
+    },
     // {
     //   title: "Super Fast Internet",
     //   description: "Connect your home with high-speed fiber",
