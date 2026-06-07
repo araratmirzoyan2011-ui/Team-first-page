@@ -234,6 +234,20 @@ function App() {
 
 
       </div>
+      <div id="mas2">
+        <div id="mas2i1i1">
+
+        </div>
+        <div id="mas2i2i1">
+
+        </div>
+        <div id="mas2i3i1">
+
+        </div>
+        <div id="mas2i4i1">
+
+        </div>
+      </div>
         
       </body>
     </>
