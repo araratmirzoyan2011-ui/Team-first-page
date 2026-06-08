@@ -275,6 +275,11 @@ function App() {
           <div className="2div2" id='mas2inkar4'></div>
         </div>
       </div>
+      <div id="mas3">
+        <h1></h1>
+        <p></p>
+        <div className="button"></div>
+      </div>
         
     </>
   )

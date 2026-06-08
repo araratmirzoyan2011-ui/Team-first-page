@@ -211,3 +211,8 @@ header{
         transform: translateX(0);
     }
 }
+#mas3{
+  width: 100%;
+  height: 200px;
+  background-color: #0f3343;
+}
