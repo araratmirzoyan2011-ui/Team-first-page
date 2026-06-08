@@ -218,6 +218,9 @@ function App() {
           }
         })}
 </div> */}
+        <div id="vernagir">
+          <h1>Newsfeed</h1>
+        </div>
         <div id="mas4" style={{ width: '100%', padding: '0 20px', boxSizing: 'border-box' }}>
         
         <Swiper
