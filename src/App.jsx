@@ -197,27 +197,7 @@ function App() {
           <p className='mas3p'>Join</p>
         </div>
       </div>
-      {/* <div id="mas4" style={{ display: 'flex' }}>
-        {obj.map((el, i) => {
-          if (i <= 17) {
-            return (
-              <div key={i} style={{ width: '400px', height: '500px', display: 'flex', flexDirection: 'column' ,border:"1px solid gray",backgroundColor:"whitesmoke",margin:"10px",borderRadius:"20px"}}>
-                <img src={el.src} style={{ width: '100%', height: '300px',borderTopRightRadius:"20px",borderTopLeftRadius:"20px" }} alt="" />
-                <p style={{ color: 'gray',marginTop:"10px" }}>{el.date}</p>
-                <p style={{ fontSize: '24px',marginTop:"20px" }}>{el.text}</p>
-              </div>
-            );
-          } else {
-            return (
-              <div key={i} style={{ width: '400px', height: '500px', display: 'flex', flexDirection: 'column' ,border:"1px solid gray",backgroundColor:"whitesmoke",margin:"10px",borderRadius:"20px"}}>
-                <p style={{ fontSize: '18px',padding:"10px",color: 'gray'}}>{el.date}</p>
-                <p style={{fontSize:"24px ",color:"black",padding:"10px"}}>{el.title}</p>
-                <p style={{ fontSize: '18px',padding:"10px" }}>{el.text}</p>
-              </div>
-            );
-          }
-        })}
-</div> */}
+      
         <div id="vernagir">
           <h1>Newsfeed</h1>
         </div>
