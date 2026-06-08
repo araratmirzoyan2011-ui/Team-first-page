@@ -276,9 +276,11 @@ function App() {
         </div>
       </div>
       <div id="mas3">
-        <h1></h1>
-        <p></p>
-        <div className="button"></div>
+        <h1>Become Team subscriber</h1>
+        <p>Join us with your number and use all advantages of Team.</p>
+        <div className="button">
+          <p>Join</p>
+        </div>
       </div>
         
     </>
