@@ -197,28 +197,68 @@ function App() {
           <p className='mas3p'>Join</p>
         </div>
       </div>
-      <div id="mas4" style={{ display: 'flex' }}>
+      {/* <div id="mas4" style={{ display: 'flex' }}>
         {obj.map((el, i) => {
           if (i <= 17) {
             return (
-              <div key={i} style={{ width: '400px', height: '600px', display: 'flex', flexDirection: 'column' ,border:"1px solid gray",backgroundColor:"whitesmoke",margin:"10px"}}>
-                <img src={el.src} style={{ width: '100%', height: '400px' }} alt="" />
-                <p style={{ color: 'gray' }}>{el.date}</p>
-                <p style={{ fontSize: '18px' }}>{el.text}</p>
+              <div key={i} style={{ width: '400px', height: '500px', display: 'flex', flexDirection: 'column' ,border:"1px solid gray",backgroundColor:"whitesmoke",margin:"10px",borderRadius:"20px"}}>
+                <img src={el.src} style={{ width: '100%', height: '300px',borderTopRightRadius:"20px",borderTopLeftRadius:"20px" }} alt="" />
+                <p style={{ color: 'gray',marginTop:"10px" }}>{el.date}</p>
+                <p style={{ fontSize: '24px',marginTop:"20px" }}>{el.text}</p>
               </div>
             );
           } else {
             return (
-              <div key={i} style={{ width: '600px', height: '600px', display: 'flex', flexDirection: 'column' }}>
-                <p style={{ fontSize: '18px' }}>{el.text}</p>
-                <p style={{ color: 'gray' }}>{el.date}</p>
-                <p style={{ fontSize: '18px' }}>{el.text}</p>
+              <div key={i} style={{ width: '400px', height: '500px', display: 'flex', flexDirection: 'column' ,border:"1px solid gray",backgroundColor:"whitesmoke",margin:"10px",borderRadius:"20px"}}>
+                <p style={{ fontSize: '18px',padding:"10px",color: 'gray'}}>{el.date}</p>
+                <p style={{fontSize:"24px ",color:"black",padding:"10px"}}>{el.title}</p>
+                <p style={{ fontSize: '18px',padding:"10px" }}>{el.text}</p>
               </div>
             );
           }
         })}
-</div>
+</div> */}
+        <div id="mas4" style={{ width: '100%', padding: '0 20px', boxSizing: 'border-box' }}>
         
+        <Swiper
+          modules={[Navigation, Pagination]}
+          spaceBetween={30}        // Քարտերի արանքի հեռավորությունը
+          slidesPerView={3}        // Էկրանին ցույց տալ 3 քարտ
+          slidesPerGroup={3}       // Թերթել 3-ական
+          navigation={true}
+          pagination={{ clickable: true }}
+          style={{ width: "100%", paddingBottom: "40px" }}
+        >
+          {obj.map((el, i) => (
+            <SwiperSlide key={i} style={{ display: 'flex', justifyContent: 'center' }}>
+              
+              {i <= 17 ? (
+                /* ԱՌԱՋԻՆ ՄԱՍ (if) - width-ը դրված է 100%, որ սկրոլլ չտա */
+                <div style={{ width: '100%', height: '500px', display: 'flex', flexDirection: 'column', border: '1px solid gray', backgroundColor: 'whitesmoke', borderRadius: '20px', overflow: 'hidden' }}>
+                  <img 
+                    src={el.src} 
+                    style={{ width: '100%', height: '300px', borderTopRightRadius: "20px", borderTopLeftRadius: "20px", objectFit: 'cover' }} 
+                    alt="" 
+                  />
+                  <div style={{ padding: '0 15px' }}>
+                    <p style={{ color: 'gray', marginTop: "10px" }}>{el.date}</p>
+                    <p style={{ fontSize: '24px', marginTop: "20px" }}>{el.text}</p>
+                  </div>
+                </div>
+              ) : (
+                /* ԵՐԿՐՈՐԴ ՄԱՍ (else) - width-ը դրված է 100%, որ սկրոլլ չտա */
+                <div style={{ width: '100%', height: '500px', display: 'flex', flexDirection: 'column', border: '1px solid gray', backgroundColor: 'whitesmoke', borderRadius: '20px', padding: '15px', boxSizing: 'border-box' }}>
+                  <p style={{ fontSize: '18px', padding: "10px 0", color: 'gray' }}>{el.date}</p>
+                  <p style={{ fontSize: "24px", color: "black", padding: "10px 0", fontWeight: 'bold' }}>{el.title}</p>
+                  <p style={{ fontSize: '18px', padding: "10px 0" }}>{el.text}</p>
+                </div>
+              )}
+
+            </SwiperSlide>
+          ))}
+        </Swiper>
+
+      </div>
     </>
   )
 }
