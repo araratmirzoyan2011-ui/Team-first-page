@@ -197,9 +197,27 @@ function App() {
           <p className='mas3p'>Join</p>
         </div>
       </div>
-      <div id="4">
-
-      </div>
+      <div id="mas4" style={{ display: 'flex' }}>
+        {obj.map((el, i) => {
+          if (i <= 17) {
+            return (
+              <div key={i} style={{ width: '400px', height: '600px', display: 'flex', flexDirection: 'column' ,border:"1px solid gray",backgroundColor:"whitesmoke",margin:"10px"}}>
+                <img src={el.src} style={{ width: '100%', height: '400px' }} alt="" />
+                <p style={{ color: 'gray' }}>{el.date}</p>
+                <p style={{ fontSize: '18px' }}>{el.text}</p>
+              </div>
+            );
+          } else {
+            return (
+              <div key={i} style={{ width: '600px', height: '600px', display: 'flex', flexDirection: 'column' }}>
+                <p style={{ fontSize: '18px' }}>{el.text}</p>
+                <p style={{ color: 'gray' }}>{el.date}</p>
+                <p style={{ fontSize: '18px' }}>{el.text}</p>
+              </div>
+            );
+          }
+        })}
+</div>
         
     </>
   )

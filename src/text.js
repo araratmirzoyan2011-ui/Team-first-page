@@ -185,3 +185,4 @@ export let obj=[
       bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17494512279093.jpeg"
     }
   ];
+
