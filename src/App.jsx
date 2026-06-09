@@ -245,10 +245,19 @@ function App() {
 
       <div id="mas5">
         <div id="mas5i1">
-
+            <h1 id='mas5h'>My Team application</h1>
+            <p className='mas5p'>Download My Team for iOS and Android</p>
+            <p className='mas5p'>Make payments, get bonuses, shake and make use of other advantages.</p>
+            <div id="mas5inkarner">
+                <img src="https://www.telecomarmenia.am/img/redesign/qr.svg" alt=""  id='mas5img'/>
+                <div id="mas5inkarner2">
+                  <img src="https://www.telecomarmenia.am/img/redesign/app_store.png" alt="" />
+                  <img src="https://www.telecomarmenia.am/img/redesign/google_play.png" alt="" id='l'/>
+                </div>
+            </div>
         </div>
         <div id="mas5i2">
-          
+
         </div>
       </div>
     </>

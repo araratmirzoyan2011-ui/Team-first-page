@@ -252,5 +252,36 @@ header{
   height: 500px;
   background-color: #0c2a38;
   display: grid;
-  grid-template-columns: auto auto;
+  grid-template-columns: 50% auto;
+}
+#mas5inkarner{
+  margin-left: 20px;
+  margin-top: 20px;
+  display: flex;
+}
+#mas5inkarner2{
+  margin-left: 10px;
+  display: flex;
+  flex-direction: column;
+}
+ #mas5img{
+  width: 100px;
+  height: 100px;
+}
+#l{
+  margin-top: 10px;
+}
+#mas5i1{
+  background-color: aqua;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+#mas5h{
+  color: #083f58;
+  font-size: 60px;
+}
+.mas5p{
+  font-size: 20px;
+  margin-top: 20px;
 }
