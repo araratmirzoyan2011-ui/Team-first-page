@@ -260,7 +260,20 @@ function App() {
             <div id='mas5i2img'></div>
         </div>
       </div>
-      <div id="mas6"></div>
+      <footer>
+        <div id="footer1">
+
+        </div>
+        <div id="footer2">
+
+        </div>
+        <div id="footer3">
+
+        </div>
+        <div id="footer4">
+          
+        </div>
+      </footer>
     </>
   )
 }
