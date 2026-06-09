@@ -257,9 +257,10 @@ function App() {
             </div>
         </div>
         <div id="mas5i2">
-
+            <div id='mas5i2img'></div>
         </div>
       </div>
+      <div id="mas6"></div>
     </>
   )
 }

@@ -249,7 +249,7 @@ header{
   margin-top: 200px;
   margin-left: 5%;
   width: 90%;
-  height: 500px;
+  height: 600px;
   background-color: #0c2a38;
   display: grid;
   grid-template-columns: 50% auto;
@@ -284,4 +284,20 @@ header{
 .mas5p{
   font-size: 20px;
   margin-top: 20px;
+}
+#mas5i2img{
+  background-image: url("https://www.telecomarmenia.am/img/redesign/app-img.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: 400px;
+  height: 500px;
+  margin-top: 100px;
+}
+#mas5i2{
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+#mas6{
+  margin-top: 400px;
 }
