@@ -246,11 +246,13 @@ header{
   text-align: center;
 }
 #mas5{
-  margin-top: 200px;
+  margin-top: 100px;
   margin-left: 5%;
   width: 90%;
   height: 600px;
-  background-color: #0c2a38;
+  background-image: url("https://static.vecteezy.com/system/resources/previews/032/353/420/non_2x/blue-and-white-gradient-background-light-abstract-soft-water-and-winter-sky-simple-wallpaper-for-presentation-illustration-vector.jpg");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
   display: grid;
   grid-template-columns: 50% auto;
 }
@@ -272,7 +274,6 @@ header{
   margin-top: 10px;
 }
 #mas5i1{
-  background-color: aqua;
   display: flex;
   flex-direction: column;
   justify-content: center;
