@@ -245,3 +245,12 @@ header{
   width: 100%;
   text-align: center;
 }
+#mas5{
+  margin-top: 200px;
+  margin-left: 5%;
+  width: 90%;
+  height: 500px;
+  background-color: #0c2a38;
+  display: grid;
+  grid-template-columns: auto auto;
+}

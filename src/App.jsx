@@ -242,6 +242,15 @@ function App() {
         </Swiper>
 
       </div>
+
+      <div id="mas5">
+        <div id="mas5i1">
+
+        </div>
+        <div id="mas5i2">
+          
+        </div>
+      </div>
     </>
   )
 }
