@@ -356,3 +356,20 @@ footer{
   justify-content: center;
   align-items: center;
 }
+#gic{
+  margin-top: 60px;
+  width: 93%;
+  margin-left: 3%;
+  height: 20px;
+  display: flex;
+}
+.gic{
+  width: 95%;
+  height: 1px;
+  background-color: gray;
+  margin-top: 15px;
+}
+#gcayinteqst{
+  color: gray;
+  margin-left: 10px;
+}

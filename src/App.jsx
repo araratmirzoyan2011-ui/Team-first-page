@@ -214,7 +214,7 @@ function App() {
             <SwiperSlide key={i} style={{ display: 'flex', justifyContent: 'center' }}>
               
               {i <= 17 ? (
-                <div style={{ width: '100%', height: '500px', display: 'flex', flexDirection: 'column', border: '1px solid gray', backgroundColor: 'whitesmoke', borderRadius: '20px', overflow: 'hidden' }}>
+                <div style={{ width: '90%', height: '500px', display: 'flex', flexDirection: 'column', border: '1px solid gray', backgroundColor: 'whitesmoke', borderRadius: '20px', overflow: 'hidden' }}>
                   <img 
                     src={el.src} 
                     style={{ width: '100%', height: '300px', borderTopRightRadius: "20px", borderTopLeftRadius: "20px", objectFit: 'cover' }} 
@@ -226,7 +226,7 @@ function App() {
                   </div>
                 </div>
               ) : (
-                <div style={{ width: '100%', height: '500px', display: 'flex', flexDirection: 'column', border: '1px solid gray', backgroundColor: 'whitesmoke', borderRadius: '20px', padding: '15px', boxSizing: 'border-box' }}>
+                <div style={{ width: '90%', height: '500px', display: 'flex', flexDirection: 'column', border: '1px solid gray', backgroundColor: 'whitesmoke', borderRadius: '20px', padding: '15px', boxSizing: 'border-box' }}>
                   <p style={{ fontSize: '18px', padding: "10px 0", color: 'gray' }}>{el.date}</p>
                   <p style={{ fontSize: "24px", color: "black", padding: "10px 0", fontWeight: 'bold' }}>{el.title}</p>
                   <p style={{ fontSize: '18px', padding: "10px 0" }}>{el.text}</p>
@@ -240,7 +240,7 @@ function App() {
       </div>
           <div id="gic">
             <div className="gic"></div>
-            <a href="">See more</a>
+            <a href="" id='gcayinteqst'>See more</a>
           </div>
       <div id="mas5">
         <div id="mas5i1">
