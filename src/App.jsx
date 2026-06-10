@@ -86,60 +86,59 @@ function App() {
       <div id="main">
       
         <Swiper
-  modules={[Navigation, Pagination, Autoplay]}
-  spaceBetween={0}
-  slidesPerView={1}
-  navigation={true}
-  pagination={{ clickable: true }}
-  autoplay={{ delay: 4000, disableOnInteraction: false }}
-  style={{ width: "100%", height: "500px" }}
->
-  {slidesData.map((slide, index) => (
-    <SwiperSlide key={index}>
-      
-      <div style={{ display: 'flex', width: '100%', height: '100%' }}>
-        
-        <div style={{
-          flex: 1, 
-          backgroundColor: '#083f58', 
-          color: 'white',
-          display: 'flex',
-          flexDirection: 'column',
-          justifyContent: 'center',
-          alignItems: 'flex-start',
-          paddingLeft: '10%',
-          paddingRight: '5%'
-        }}>
-          <h1 style={{ fontSize: "3.5rem", fontWeight: "bold", margin: "0 0 10px 0", color: '#e5534c' }}>
-            {slide.title} 
-          </h1>
-          <p style={{ fontSize: "1.8rem", fontWeight: "300", margin: "0 0 30px 0", opacity: 0.9 }}>
-            {slide.description}
-          </p>
-          <button style={{
-            padding: "12px 40px",
-            fontSize: "1rem",
-            color: "white",
-            backgroundColor: "#e5534c",
-            border: "none",
-            borderRadius: "25px",
-          }}>
-            {slide.buttonText}
-          </button>
-        </div>
-        <div style={{
-          flex: 1, 
-          backgroundImage: `url(${slide.bgImage})`,
-          backgroundSize: 'cover',
-          backgroundPosition: 'center',
-        }}>
-        </div>
+            modules={[Navigation, Pagination, Autoplay]}
+            spaceBetween={0}
+            slidesPerView={1}
+            navigation={true}
+            pagination={{ clickable: true }}
+            autoplay={{ delay: 4000, disableOnInteraction: false }}
+            style={{ width: "100%", height: "500px" }}
+          >
+            {slidesData.map((slide, index) => (
+              <SwiperSlide key={index}>
+                
+                <div style={{ display: 'flex', width: '100%', height: '100%',backgroundColor: slide.url,  }}>
+                  
+                  <div style={{
+                    flex: 1, 
+                    color: 'white',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    justifyContent: 'center',
+                    alignItems: 'flex-start',
+                    paddingLeft: '10%',
+                    paddingRight: '5%'
+                  }}>
+                    <h1 style={{ fontSize: "3.5rem", fontWeight: "bold", margin: "0 0 10px 0", color: '#e5534c' }}>
+                      {slide.title} 
+                    </h1>
+                    <p style={{ fontSize: "1.8rem", fontWeight: "300", margin: "0 0 30px 0", opacity: 0.9 }}>
+                      {slide.description}
+                    </p>
+                    <button style={{
+                      padding: "12px 40px",
+                      fontSize: "1rem",
+                      color: "white",
+                      backgroundColor: "#e5534c",
+                      border: "none",
+                      borderRadius: "25px",
+                    }}>
+                      {slide.buttonText}
+                    </button>
+                  </div>
+                  <div style={{
+                    flex: 1, 
+                    backgroundImage: `url(${slide.bgImage})`,
+                    backgroundSize: 'cover',
+                    backgroundPosition: 'center',
+                  }}>
+                  </div>
 
-      </div>
+                </div>
 
-    </SwiperSlide>
-  ))}
-</Swiper>
+              </SwiperSlide>
+            ))}
+  </Swiper>
     
   
 
