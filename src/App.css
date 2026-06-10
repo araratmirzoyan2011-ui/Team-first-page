@@ -247,17 +247,13 @@ header{
 }
 #mas5{
   margin-top: 100px;
-  /* margin-left: 5%; */
   width: 100%;
-  height: 600px;
-  background-image: url("https://static.vecteezy.com/system/resources/previews/032/353/420/non_2x/blue-and-white-gradient-background-light-abstract-soft-water-and-winter-sky-simple-wallpaper-for-presentation-illustration-vector.jpg");
-  background-size: 100% 100%;
+  height: 600px;background-size: 100% 100%;
   background-repeat: no-repeat;
-  /* display: grid;
-  grid-template-columns: 50% auto; */
   display: flex;
   flex-direction: row;
   justify-content: space-evenly;
+  background: linear-gradient(160deg,  #ffff 62%, rgba(15, 228, 228, 0.524) 62%);
 }
 .mas5inkarner{
   margin-left: 20px;
@@ -293,7 +289,7 @@ header{
   background-image: url("https://www.telecomarmenia.am/img/redesign/app-img.png");
   background-size: contain;
   background-repeat: no-repeat;
-  width: 400px;
+  width: 600px;
   height: 500px;
   margin-top: 100px;
 }
