@@ -111,7 +111,7 @@ function App() {
           paddingRight: '5%'
         }}>
           <h1 style={{ fontSize: "3.5rem", fontWeight: "bold", margin: "0 0 10px 0", color: '#e5534c' }}>
-            {slide.title}
+            {slide.title} 
           </h1>
           <p style={{ fontSize: "1.8rem", fontWeight: "300", margin: "0 0 30px 0", opacity: 0.9 }}>
             {slide.description}
@@ -119,12 +119,10 @@ function App() {
           <button style={{
             padding: "12px 40px",
             fontSize: "1rem",
-            fontWeight: "bold",
             color: "white",
             backgroundColor: "#e5534c",
             border: "none",
             borderRadius: "25px",
-            cursor: "pointer"
           }}>
             {slide.buttonText}
           </button>
@@ -205,9 +203,9 @@ function App() {
         
         <Swiper
           modules={[Navigation, Pagination]}
-          spaceBetween={30}        // Քարտերի արանքի հեռավորությունը
-          slidesPerView={3}        // Էկրանին ցույց տալ 3 քարտ
-          slidesPerGroup={3}       // Թերթել 3-ական
+          spaceBetween={30}
+          slidesPerView={3}
+          slidesPerGroup={3}
           navigation={true}
           pagination={{ clickable: true }}
           style={{ width: "100%", paddingBottom: "40px" }}
@@ -216,7 +214,6 @@ function App() {
             <SwiperSlide key={i} style={{ display: 'flex', justifyContent: 'center' }}>
               
               {i <= 17 ? (
-                /* ԱՌԱՋԻՆ ՄԱՍ (if) - width-ը դրված է 100%, որ սկրոլլ չտա */
                 <div style={{ width: '100%', height: '500px', display: 'flex', flexDirection: 'column', border: '1px solid gray', backgroundColor: 'whitesmoke', borderRadius: '20px', overflow: 'hidden' }}>
                   <img 
                     src={el.src} 
@@ -229,7 +226,6 @@ function App() {
                   </div>
                 </div>
               ) : (
-                /* ԵՐԿՐՈՐԴ ՄԱՍ (else) - width-ը դրված է 100%, որ սկրոլլ չտա */
                 <div style={{ width: '100%', height: '500px', display: 'flex', flexDirection: 'column', border: '1px solid gray', backgroundColor: 'whitesmoke', borderRadius: '20px', padding: '15px', boxSizing: 'border-box' }}>
                   <p style={{ fontSize: '18px', padding: "10px 0", color: 'gray' }}>{el.date}</p>
                   <p style={{ fontSize: "24px", color: "black", padding: "10px 0", fontWeight: 'bold' }}>{el.title}</p>
@@ -242,7 +238,10 @@ function App() {
         </Swiper>
 
       </div>
-
+          <div id="gic">
+            <div className="gic"></div>
+            <a href="">See more</a>
+          </div>
       <div id="mas5">
         <div id="mas5i1">
             <h1 id='mas5h'>My Team application</h1>
