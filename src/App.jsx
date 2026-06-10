@@ -85,7 +85,7 @@ function App() {
       </header>
       <div id="main">
       
-        <Swiper
+        {/* <Swiper
             modules={[Navigation, Pagination, Autoplay]}
             spaceBetween={0}
             slidesPerView={1}
@@ -97,7 +97,7 @@ function App() {
             {slidesData.map((slide, index) => (
               <SwiperSlide key={index}>
                 
-                <div style={{ display: 'flex', width: '100%', height: '100%',backgroundColor: slide.url,  }}>
+                <div style={{ display: 'flex', width: '100%', height: '100%',backgroundColor: slide.url, justifyContent:"center"}}>
                   
                   <div style={{
                     flex: 1, 
@@ -127,6 +127,8 @@ function App() {
                     </button>
                   </div>
                   <div style={{
+                    width:"400px",
+                    height:"400px",
                     flex: 1, 
                     backgroundImage: `url(${slide.bgImage})`,
                     backgroundSize: 'cover',
@@ -138,8 +140,82 @@ function App() {
 
               </SwiperSlide>
             ))}
-  </Swiper>
-    
+  </Swiper> */}
+  <Swiper
+      modules={[Navigation, Pagination, Autoplay]}
+      spaceBetween={0}
+      slidesPerView={1}
+      navigation={true}
+      pagination={{ clickable: true }}
+      autoplay={{ delay: 4000, disableOnInteraction: false }}
+      style={{ width: "100%", height: "500px" }}
+    >
+      {slidesData.map((slide, index) => (
+        <SwiperSlide key={index}>
+          {[1, 4, 10].includes(index) ? (
+            <div
+              style={{
+                display: "flex",
+                width: "100%",
+                height: "100%",
+                justifyContent: "center",
+              }}
+            >
+              <div
+                style={{
+                  width:"400px",
+                  flex: 1,
+                  backgroundImage: `url(${slide.bgImage})`,
+                  backgroundSize: "contain",
+                  backgroundRepeat:"no-repeat",
+                  backgroundPosition: "center",
+                }}
+              />
+            </div>
+          ) : (
+            <div
+              style={{
+                display: "flex",
+                width: "100%",
+                height: "100%",
+                backgroundColor: "#f4f0e6",
+                alignItems: "center"
+              }}
+            >
+              <div
+                style={{
+                  width: "50%",
+                  color: "white",
+                  display: "flex",
+                  flexDirection: "column",
+                  justifyContent: "center",
+                  alignItems: "flex-start",
+                  paddingLeft: "10%",
+                  paddingRight: "5%",
+                  boxSizing: "border-box"
+                }}
+              >
+                <h1>{slide.title}</h1>
+                <p>{slide.description}</p>
+                <button>{slide.buttonText}</button>
+              </div>
+
+              {/* Աջ մաս (Նկար) - 50% լայնություն և contain, որ չկտրվի */}
+              <div
+                style={{
+                  width: "50%",
+                  height: "100%",
+                  backgroundImage: `url(${slide.bgImage})`,
+                  backgroundSize: "contain", // Որ պլանշետի նկարը ներքևից չկտրվի
+                  backgroundRepeat: "no-repeat",
+                  backgroundPosition: "bottom center", // Կպած ներքևի եզրին
+                }}
+              />
+            </div>
+          )}
+        </SwiperSlide>
+      ))}
+    </Swiper>
   
 
 

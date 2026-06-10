@@ -207,3 +207,13 @@ export let obj=[
     }
   ];
 
+{/* <div style={{ display: 'flex', width: '100%', height: '100%',backgroundColor: slide.url,justifyContent:"center"  }}>
+                  <div style={{
+                    flex: 1, 
+                    backgroundImage: `url(${slide.bgImage})`,
+                    backgroundSize: 'cover',
+                    backgroundPosition: 'center',
+                  }}>
+                  </div>
+
+                </div> */}
