@@ -152,7 +152,9 @@ function App() {
     >
       {slidesData.map((slide, index) => (
         <SwiperSlide key={index}>
-          {[1, 4, 10].includes(index) ? (
+          
+          {/* 1. Եթե ինդեքսը 1 կամ 4 է */}
+          {[1, 4].includes(index) ? (
             <div
               style={{
                 display: "flex",
@@ -163,16 +165,80 @@ function App() {
             >
               <div
                 style={{
-                  width:"400px",
-                  flex: 1,
+                  width: "100%",
+                  height: "100%",
                   backgroundImage: `url(${slide.bgImage})`,
                   backgroundSize: "contain",
-                  backgroundRepeat:"no-repeat",
+                  backgroundRepeat: "no-repeat",
                   backgroundPosition: "center",
                 }}
               />
             </div>
+          ) : [10].includes(index) ? (
+            /* 2. Եթե ինդեքսը 10 է */
+            <div
+              style={{
+                display: "flex",
+                width: "100%",
+                height: "100%",
+                justifyContent: "center",
+                backgroundColor: "#02273a"
+              }}
+            >
+              <div
+                style={{
+                  width: "100%",
+                  height: "100%",
+                  backgroundImage: `url(${slide.bgImage})`,
+                  backgroundSize: "contain",
+                  backgroundRepeat: "no-repeat",
+                  backgroundPosition: "center",
+                }}
+              />
+            </div>
+          ) : [0].includes(index) ? (
+            /* 3. ՀԵՆՑ ՔՈ ՈՒԶԱԾ 0 ԻՆԴԵՔՍԻ ԿՈԴԸ */
+            <div
+              style={{
+                display: "flex",
+                width: "100%",
+                height: "100%",
+                backgroundColor: "#02273a",
+                alignItems: "center",
+                
+              }}
+            >
+              <div
+                style={{
+                  width: "50%",
+                  color: "#333", 
+                  display: "flex",
+                  flexDirection: "column",
+                  justifyContent: "center",
+                  alignItems: "flex-start",
+                  paddingLeft: "10%",
+                  paddingRight: "5%",
+                  boxSizing: "border-box",
+                  color:"white"
+                }}
+              >
+                <h1  className='sliderh1'>{slide.description}</h1>
+                <button className='sliderbutton1'>More</button>
+              </div>
+
+              <div
+                style={{
+                  width: "50%",
+                  height: "100%",
+                  backgroundImage: `url(${slide.bgImage})`,
+                  backgroundSize: "contain",
+                  backgroundRepeat: "no-repeat",
+                  backgroundPosition: "center"
+                }}
+              />
+            </div>
           ) : (
+            /* 4. Մնացած բոլոր այլ ինդեքսների համար (else) */
             <div
               style={{
                 display: "flex",
@@ -185,7 +251,7 @@ function App() {
               <div
                 style={{
                   width: "50%",
-                  color: "white",
+                  color: "#333",
                   display: "flex",
                   flexDirection: "column",
                   justifyContent: "center",
@@ -195,24 +261,24 @@ function App() {
                   boxSizing: "border-box"
                 }}
               >
-                <h1>{slide.title}</h1>
-                <p>{slide.description}</p>
-                <button>{slide.buttonText}</button>
+                <h1 className='sliderh1'>{slide.title}</h1>
+                <p className='sliderp1'>{slide.description}</p>
+                <button className='sliderbutton2'>More</button>
               </div>
 
-              {/* Աջ մաս (Նկար) - 50% լայնություն և contain, որ չկտրվի */}
               <div
                 style={{
                   width: "50%",
                   height: "100%",
                   backgroundImage: `url(${slide.bgImage})`,
-                  backgroundSize: "contain", // Որ պլանշետի նկարը ներքևից չկտրվի
+                  backgroundSize: "contain",
                   backgroundRepeat: "no-repeat",
-                  backgroundPosition: "bottom center", // Կպած ներքևի եզրին
+                  backgroundPosition: "center"
                 }}
               />
             </div>
           )}
+
         </SwiperSlide>
       ))}
     </Swiper>

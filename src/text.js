@@ -128,9 +128,8 @@ export let obj=[
 
       export const slidesData = [
     {
-      title: "Արի՛ Team Place՝ քո արտոնությունների հետևից",
-      description: "Բացահայտիր բոլոր հատուկ առաջարկները հենց հիմա:",
-      buttonText: "Ավելին",
+      description: "Come to Team Place for your privileges",
+      buttonText: "More",
       bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17786566223832.png" 
     },
     {
