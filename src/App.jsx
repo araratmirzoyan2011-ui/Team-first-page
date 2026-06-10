@@ -237,6 +237,47 @@ function App() {
                 }}
               />
             </div>
+          ) :[6].includes(index) ? (
+            /* 3. ՀԵՆՑ ՔՈ ՈՒԶԱԾ 0 ԻՆԴԵՔՍԻ ԿՈԴԸ */
+            <div
+              style={{
+                display: "flex",
+                width: "100%",
+                height: "100%",
+                backgroundColor: "#f4f0e6",
+                alignItems: "center",
+                
+              }}
+            >
+              <div
+                style={{
+                  width: "50%",
+                  color: "#333", 
+                  display: "flex",
+                  flexDirection: "column",
+                  justifyContent: "center",
+                  alignItems: "flex-start",
+                  paddingLeft: "10%",
+                  paddingRight: "5%",
+                  boxSizing: "border-box",
+                  color:"white"
+                }}
+              >
+                <h1  className='sliderh11'>{slide.description}</h1>
+                <button className='sliderbutton2'>More</button>
+              </div>
+
+              <div
+                style={{
+                  width: "50%",
+                  height: "100%",
+                  backgroundImage: `url(${slide.bgImage})`,
+                  backgroundSize: "contain",
+                  backgroundRepeat: "no-repeat",
+                  backgroundPosition: "center"
+                }}
+              />
+            </div>
           ) : (
             /* 4. Մնացած բոլոր այլ ինդեքսների համար (else) */
             <div

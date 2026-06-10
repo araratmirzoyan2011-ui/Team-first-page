@@ -163,9 +163,8 @@ export let obj=[
       bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17788321273365.png"
     },
     { 
-      title: "Ռոումինգ, որ գալիս է քեզ հետ",
-      description: "Մնա կապի մեջ աշխարհի ցանկացած կետում՝ ամենահարմար պայմաններով:",
-      buttonText: "Ավելին", 
+      description: "Roaming that moves with you:",
+      buttonText: "More", 
       bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17708821913808.png" 
     },
     {
