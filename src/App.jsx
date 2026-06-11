@@ -395,7 +395,48 @@ function App() {
                 }}
               />
             </div>
-          ) :(
+          ) : [9].includes(index) ? (
+            <div
+  style={{
+    display: "flex",
+    flexDirection: "row-reverse", /* Ավելացրինք սա, որպեսզի տեղերով փոխվեն */
+    width: "100%",
+    height: "100%",
+    backgroundColor:"#02273a",
+    alignItems: "center"
+  }}
+>
+  {/* Սա տեքստի div-ն է, որն այժմ կլինի աջից */}
+   <div
+                style={{
+                  width: "50%",
+                  color: "#333", 
+                  display: "flex",
+                  flexDirection: "column",
+                  justifyContent: "center",
+                  alignItems: "flex-start",
+                  paddingLeft: "10%",
+                  paddingRight: "5%",
+                  boxSizing: "border-box",
+                  color:"white"
+                }}
+              >
+                <h1  className='sliderh1'>{slide.description}</h1>
+                <button className='sliderbutton1'>More</button>
+              </div>
+
+              <div
+                style={{
+                  width: "50%",
+                  height: "100%",
+                  backgroundImage: `url(${slide.bgImage})`,
+                  backgroundSize: "contain",
+                  backgroundRepeat: "no-repeat",
+                  backgroundPosition: "center"
+                }}
+              />
+            </div>
+          ) : (
             /* 4. Մնացած բոլոր այլ ինդեքսների համար (else) */
             <div
               style={{

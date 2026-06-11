@@ -139,15 +139,15 @@ export let obj=[
       bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17784978911155.jpeg"
     },
     {
-      title: "ԿՈՍՄՈ 4` 25% զեղչով",
-      description: "Տունը այնտեղ է, որտեղ միասին ենք",
-      buttonText: "Ավելին",
+      
+      title: "COSMO 4: 25% off",
+      description: "Home is where we are together",
       bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17760603211125.png"
     },
     {
-      title: "Լիցքավորի՛ր առցանց",
-      description: "Կատարիր վճարումներդ My Team հավելվածի և մեր կայքի միջոցով:",
-      buttonText: "Ավելին",
+     
+      title: " Top up online",
+      description: "Make your payments via the My Team app or through our website.",
       bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17714010168919.jpeg" 
     },
     {
@@ -158,7 +158,7 @@ export let obj=[
     },
     {
       title: "Honor 600 Lite",
-      description: "Քո հաջողության մեկնարկը",
+      description: "Start of your success",
       buttonText: "Ավելին",
       bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17788321273365.png"
     },
@@ -174,14 +174,14 @@ export let obj=[
       bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17400318089669.png"
     },
     {
-      title: "Ցանկացած սմարթֆոն",
-      description: "Ձեռք բերիր լավագույն մոդելները հատուկ առաջարկով:",
+      
+      title: "Any smartphone",
+      description: "0% -0% -0% When joining Be Free",
       buttonText: "Ավելին",
       bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/1778588597332.png"
     },
     {
-      title: "Խաղից դուրս արագություն",
-      description: "Վայելիր գերհզոր ինտերնետի անսահմանափակ հնարավորությունները:",
+      description: "Speed beyond the game",
       buttonText: "Ավելին",
       bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17551722211701.png" 
     },
@@ -192,26 +192,15 @@ export let obj=[
       bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17574203779594.jpeg"
     },
     {
-      title: "ԿՈՍՄՈ",
-      description: "Առաջին ամիսն ԱՆՎՃԱՐ` առցանց միանալու դեպքում:",
+      title: "COSMO",
+      description: "Join online now and get the first month free.",
       buttonText: "Ավելին",
       bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17775254728686.png"
     },
     {
       title: "Be Free 3500",
-      description: "Անսահմանափակ ինտերնետ և անդադար կապ հենց քո հեռախոսում:",
+      description: "Unlimited internet",
       buttonText: "Ավելին",
       bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17494512279093.jpeg"
     }
   ];
-
-{/* <div style={{ display: 'flex', width: '100%', height: '100%',backgroundColor: slide.url,justifyContent:"center"  }}>
-                  <div style={{
-                    flex: 1, 
-                    backgroundImage: `url(${slide.bgImage})`,
-                    backgroundSize: 'cover',
-                    backgroundPosition: 'center',
-                  }}>
-                  </div>
-
-                </div> */}
