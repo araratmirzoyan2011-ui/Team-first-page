@@ -168,8 +168,8 @@ export let obj=[
       bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17708821913808.png" 
     },
     {
-      title: "Շեյքի՛ր և Շահի՛ր",
-      description: "Բազմաթիվ նվերներ",
+      title: "Shake and Win!",
+      description: "Many prizes!",
       buttonText: "Միանալ",
       bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17400318089669.png"
     },

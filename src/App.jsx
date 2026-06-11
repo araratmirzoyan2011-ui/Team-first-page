@@ -278,6 +278,85 @@ function App() {
                 }}
               />
             </div>
+          ) :[7].includes(index) ? (
+            <div
+  style={{
+    display: "flex",
+    width: "100%",
+    height: "100%",
+    backgroundColor: "#113843", // Հիմնական մուգ ֆոնը
+    alignItems: "center",
+    position: "relative",
+    overflow: "hidden",
+  }}
+>
+  {/* 1. SVG Շերտավոր Ալիքներ՝ արդեն մեջտեղի հատվածում */}
+  <svg 
+    style={{
+      position: "absolute",
+      top: 0,
+      left: 0,
+      width: "100%",
+      height: "100%", // Ծածկում է ամբողջ բարձրությունը
+      zIndex: 1,      // Մնում է տեքստի ու նկարի հետևում
+      pointerEvents: "none"
+    }}
+    xmlns="http://www.w3.org/2000/svg" 
+    viewBox="0 0 1440 800" /* Փոխվել է viewBox-ը ավելի բարձր հարթության համար */
+    preserveAspectRatio="none"
+  >
+    {/* Շերտ 1 (Ամենահետևի ալիքը՝ մի փոքր ավելի բաց երանգ) */}
+    <path 
+      fill="#174450" 
+      d="M0,350 C360,250 720,450 1080,320 C1260,260 1380,300 1440,320 L1440,800 L0,800 Z"
+    ></path>
+    
+    {/* Շերտ 2 (Մեջտեղի ալիքը՝ նուրբ անցումով) */}
+    <path 
+      fill="#143d49" 
+      d="M0,420 C400,320 680,500 1020,380 C1200,320 1350,380 1440,400 L1440,800 L0,800 Z"
+    ></path>
+
+    {/* Շերտ 3 (Ամենաառջևի մուգ շերտը, որը ձևավորում է ներքևի հարթ մասը) */}
+    <path 
+      fill="#113843" 
+      d="M0,500 C300,420 750,560 1100,460 C1250,420 1370,470 1440,490 L1440,800 L0,800 Z"
+    ></path>
+  </svg>
+
+  {/* 2. Ձախ կողմի Տեքստային մաս */}
+  <div
+    style={{
+      width: "50%",
+      display: "flex",
+      flexDirection: "column",
+      justifyContent: "center",
+      alignItems: "flex-start",
+      paddingLeft: "10%",
+      paddingRight: "5%",
+      boxSizing: "border-box",
+      color: "white",
+      zIndex: 10, // Ալիքներից առաջ բերելու համար
+    }}
+  >
+    <h1 className='sliderh1'>{slide.title}</h1>
+                <p className='sliderp1'>{slide.description}</p>
+    <button className='sliderbutton2'>More</button>
+  </div>
+      
+  {/* 3. Աջ կողմի նկարը (օրինակ՝ հեռախոսը կամ պլանշետը) */}
+  <div
+    style={{
+      width: "50%",
+      height: "100%",
+      backgroundImage: `url(${slide.bgImage})`,
+      backgroundSize: "contain",
+      backgroundRepeat: "no-repeat",
+      backgroundPosition: "center",
+      zIndex: 10, // Ալիքներից առաջ բերելու համար
+    }}
+  />
+</div>
           ) : (
             /* 4. Մնացած բոլոր այլ ինդեքսների համար (else) */
             <div
