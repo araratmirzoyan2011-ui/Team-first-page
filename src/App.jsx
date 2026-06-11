@@ -279,19 +279,20 @@ function App() {
               />
             </div>
           ) :[7].includes(index) ? (
+            /* 3. ՀԵՆՑ ՔՈ ՈՒԶԱԾ 0 ԻՆԴԵՔՍԻ ԿՈԴԸ */
             <div
-  style={{
-    display: "flex",
-    width: "100%",
-    height: "100%",
-    backgroundColor: "#113843", // Հիմնական մուգ ֆոնը
-    alignItems: "center",
-    position: "relative",
+              style={{
+                display: "flex",
+                width: "100%",
+                height: "100%",
+                backgroundColor: "#143d49",
+                // background:url("https://media.istockphoto.com/id/1483338059/vector/blue-abstract-wawe-in-realistic-style-polygonal-background-rectangular-textured-design.jpg?s=612x612&w=is&k=20&c=YCUz0f8apsQNmEgTmYtJme2CYVQShDF1IcgfY6uWwF0="),
+                alignItems: "center",
+                position: "relative",
     overflow: "hidden",
-  }}
->
-  {/* 1. SVG Շերտավոր Ալիքներ՝ արդեն մեջտեղի հատվածում */}
-  <svg 
+              }}
+            >
+              <svg 
     style={{
       position: "absolute",
       top: 0,
@@ -323,41 +324,78 @@ function App() {
       d="M0,500 C300,420 750,560 1100,460 C1250,420 1370,470 1440,490 L1440,800 L0,800 Z"
     ></path>
   </svg>
-
-  {/* 2. Ձախ կողմի Տեքստային մաս */}
-  <div
-    style={{
-      width: "50%",
-      display: "flex",
-      flexDirection: "column",
-      justifyContent: "center",
-      alignItems: "flex-start",
-      paddingLeft: "10%",
-      paddingRight: "5%",
-      boxSizing: "border-box",
-      color: "white",
-      zIndex: 10, // Ալիքներից առաջ բերելու համար
-    }}
-  >
-    <h1 className='sliderh1'>{slide.title}</h1>
+              <div
+                style={{
+                  width: "50%",
+                  color: "#333", 
+                  display: "flex",
+                  flexDirection: "column",
+                  justifyContent: "center",
+                  alignItems: "flex-start",
+                  paddingLeft: "10%",
+                  paddingRight: "5%",
+                  boxSizing: "border-box",
+                  color:"white",
+      zIndex: 10,
+                }}
+              >
+                <h1 className='sliderh1'>{slide.title}</h1>
                 <p className='sliderp1'>{slide.description}</p>
-    <button className='sliderbutton2'>More</button>
-  </div>
-      
-  {/* 3. Աջ կողմի նկարը (օրինակ՝ հեռախոսը կամ պլանշետը) */}
-  <div
-    style={{
-      width: "50%",
-      height: "100%",
-      backgroundImage: `url(${slide.bgImage})`,
-      backgroundSize: "contain",
-      backgroundRepeat: "no-repeat",
-      backgroundPosition: "center",
-      zIndex: 10, // Ալիքներից առաջ բերելու համար
-    }}
-  />
-</div>
-          ) : (
+                <button className='sliderbutton2'>More</button>
+              </div>
+                  
+              <div
+                style={{
+                  width: "50%",
+                  height: "100%",
+                  backgroundImage: `url(${slide.bgImage})`,
+                  backgroundSize: "contain",
+                  backgroundRepeat: "no-repeat",
+                  backgroundPosition: "center",
+      zIndex: 10,
+                }}
+              />
+            </div>
+          ) : [8].includes(index) ? (
+            <div
+              style={{
+                display: "flex",
+                width: "100%",
+                height: "100%",
+                background: "radial-gradient(circle at 60% 20%, #eaa2cc 0%, #ffffff 74%)",
+                alignItems: "center"
+              }}
+            >
+              <div
+                style={{
+                  width: "50%",
+                  color: "#333",
+                  display: "flex",
+                  flexDirection: "column",
+                  justifyContent: "center",
+                  alignItems: "flex-start",
+                  paddingLeft: "10%",
+                  paddingRight: "5%",
+                  boxSizing: "border-box"
+                }}
+              >
+                <h1 className='sliderh1'>{slide.title}</h1>
+                <p className='sliderp1'>{slide.description}</p>
+                <button className='sliderbutton2'>More</button>
+              </div>
+
+              <div
+                style={{
+                  width: "50%",
+                  height: "100%",
+                  backgroundImage: `url(${slide.bgImage})`,
+                  backgroundSize: "contain",
+                  backgroundRepeat: "no-repeat",
+                  backgroundPosition: "center"
+                }}
+              />
+            </div>
+          ) :(
             /* 4. Մնացած բոլոր այլ ինդեքսների համար (else) */
             <div
               style={{
