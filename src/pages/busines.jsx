@@ -316,6 +316,71 @@ function Busines(){
           <h1>Read More</h1>
         </div>
       </div>
+      <footer>
+        <div id="footer1" className='fot'>
+          <div class="imglogo2"></div>
+          <div className="logos">
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-youtube"></i>
+          </div>
+          <div className="logos">
+            <i class="fa-solid fa-phone"></i>
+            <p>100</p>
+          </div>
+          <div className="logos">
+            <i class="fa-regular fa-envelope"></i>
+            <p>info@telecomarmenia.am</p>
+          </div>
+          <div className="mas5inkarner4">
+                <img src="https://www.telecomarmenia.am/img/redesign/qr.svg" alt=""  id='mas5img'/>
+                <div className="mas5inkarner2">
+                  <img src="https://www.telecomarmenia.am/img/redesign/app_store.png" alt="" className='imagemas5' />
+                  <img src="https://www.telecomarmenia.am/img/redesign/google_play.png" alt="" id='l'className='imagemas5'/>
+                </div>
+          </div>
+        </div>
+        <div id="footer2" className='fot'>
+          <img src="https://www.telecomarmenia.am/files/icons/1/16511388037707/45x45.png" alt="" className="footernkar" />
+          <h1 className='footerh'>About Company</h1>
+          <p className="footerp">About us</p>
+          <p className="footerp">Connections museum</p>
+          <p className="footerp">News</p>
+          <p className="footerp">Career in Telecom Armenia</p>
+          <p className="footerp">Results and reporting</p>
+          <p className="footerp">Corporate Ethics and Compliance</p>
+          <p className="footerp">Sustainable Development</p>
+          <p className="footerp">To shareholders</p>
+        </div>
+        <div id="footer3" className='fot'>
+          <img src="https://www.telecomarmenia.am/files/icons/1/16511387478667/45x45.png" alt="" className="footernkar" />
+          <h1 className='footerh'>Information</h1>
+          <p className="footerp">Terms and conditions</p>
+          <p className="footerp">Security</p>
+          <p className="footerp">E-shop terms</p>
+          <p className="footerp">Credit terms</p>
+          <p className="footerp">Delivery terms</p>
+          <p className="footerp">Sales and service centers</p>
+          <p className="footerp">Coverage</p>
+          <p className="footerp">Mobile network coverage areas</p>
+          <p className="footerp">Team internet available areas</p>
+          <p className="footerp">Useful documents</p>
+          <p className="footerp">Partners and suppliers</p>
+          <p className="footerp">Privacy policy</p>
+          <p className="footerp">RA regions’ codes</p>
+        </div>
+        <div id="footer4" className='fot'>
+          <img src="https://www.telecomarmenia.am/files/icons/1/16511387748123/45x45.png" alt="" className="footernkar" />
+          <h1 className='footerh'> Team applications</h1>
+          <p className="footerp">TeamTV</p>
+          <p className="footerp">My Team</p>
+          <p className="footerp">TeamPay</p>
+          <p className="footerp">Team Energy</p>
+        </div>
+      </footer>
+      <div id="footer">
+        <p>© 2026 Telecom Armenia OJSC. All rights reserved. Developed by Team Solutions CJSC.</p>
+      </div>
     </>
     
     )   

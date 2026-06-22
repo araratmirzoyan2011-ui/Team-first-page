@@ -277,7 +277,7 @@ header{
 #mas4{
     width: 100%;
     height: 500px;
-    background-color: #083f58;
+    background-color:#0b2531;
     display: flex;
     flex-direction: column;
     color: white;
@@ -320,7 +320,7 @@ label{
 #mas51{
     width: 100%;
     height: 600px;
-    background-color: #083f58;
+    background-color: #0b2531;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -356,4 +356,74 @@ img{
     width: 200px;
     height: 40px;
     text-align: center;
+}footer{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  width: 100%;
+  height: 600px;
+  background-color: #083f58;
+  color: white;
+}
+.logos{
+  display: flex;
+  margin-top: 30px;
+  margin-left: 5%;
+  font-size: 20px;
+}
+.imglogo2{
+  margin-left: 5%;
+  width: 200px;
+  height:  60px;
+  color: #2c3843;
+  background-image: url("https://www.telecomarmenia.am/img/logo-light.svg?v=1");
+  background-size: contain;
+  background-repeat:no-repeat ;
+}
+.footerh{
+  margin-top: 20px;
+  font-size: 20px;
+}
+.footerp{
+  color: rgb(178, 173, 173);
+  margin-top: 10px ;
+}
+.footernkar{
+  width: 60px;
+  height: 60px;
+}
+.fot{
+  margin-top: 60px;
+}
+.mas5inkarner4{
+  margin-left: 20px;
+  margin-top: 60px;
+  display: flex;
+  color: white;
+}
+#footer{
+  color: white;
+  width: 100%;
+  height: 40px;
+  background-color: #0c2a38;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.mas5inkarner4{
+  margin-left: 20px;
+  margin-top: 60px;
+  display: flex;
+  color: white;
+}
+ #mas5img{
+  width: 100px;
+  height: 100px;
+}
+#l{
+  margin-top: 5px;
+}
+.imagemas5{
+    width: 200px;
+    height: 40px;
 }
