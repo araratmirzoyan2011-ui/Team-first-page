@@ -343,11 +343,11 @@ label{
     width: 200px;
     height: 250px;
 }
-img{
+/* img{
     width: 150px;
     height: 150px;
     margin-bottom: 20px;
-}
+} */
 #button2{
     background-color: white;
     color: red;
