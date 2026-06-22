@@ -267,6 +267,55 @@ function Busines(){
           <div className="2div2" id='mas2inkar4'></div>
         </div>
       </div>
+      <div id="mas4">
+        <h1 style={{fontSize:"60px",marginTop:"60px"}}>Port in Team with your number</h1>
+        <p style={{fontSize:"24px",marginTop:"20px"}}>Become Team subscriber, enjoy the advantages of the network by keeping your mobile phone number!</p>
+        <div className="inputs">
+          <div className="input">
+            <label htmlFor="input1">Transition number (enter in the format 0XXYYYYYY)*</label>
+            <input type="number" id='input1'/>
+          </div>
+          <div className="input">
+            <label htmlFor="input2">Name Surname*</label>
+            <input type="text" id='input2'/>
+          </div>
+        </div>
+        <div className="inputs">
+          <div className="input">
+            <label htmlFor="input3">Company*</label>
+            <input type="text" id='input3'/>
+          </div>
+          <div className="input">
+            <label htmlFor="input4">Contact phone number*</label>
+            <input type="number" id='input4 '/>
+          </div>
+        </div>
+        <div id="button">
+          <h1>Join</h1>
+        </div>
+      </div>
+      <div id="mas51">
+        <h1 style={{marginTop:"20px"}}>VIRTUAL PBX</h1>
+        <div id="images">
+          <div className="ph">
+            <img src="https://www.telecomarmenia.am/img/virtual-icon-1.png" alt="" className='img'/>
+            <p>Routing the calls: not a single call to be missed</p>
+
+          </div>
+          <div className="ph">
+            <img src="https://www.telecomarmenia.am/img/virtual-icon-2.png" alt="" className='img'/>
+            <p>Recording the conversations and call statistics</p>
+            
+          </div>
+          <div className="ph">
+            <img src="https://www.telecomarmenia.am/img/virtual-icon-3.png" alt="" className='img'/>
+            <p>Voice assistant for the customers</p>
+          </div>
+        </div>
+        <div id="button2">
+          <h1>Read More</h1>
+        </div>
+      </div>
     </>
     
     )   
