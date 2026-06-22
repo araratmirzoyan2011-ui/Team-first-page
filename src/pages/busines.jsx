@@ -1,1 +1,274 @@
-// export default busines
+
+import { useState,useEffect } from 'react'
+import './bisunese.css'
+import { Swiper, SwiperSlide } from 'swiper/react';
+import { Navigation, Pagination, Autoplay } from 'swiper/modules';
+import { collection, getDocs, addDoc} from 'firebase/firestore';
+import 'swiper/css';
+import 'swiper/css/navigation';
+import 'swiper/css/pagination';
+
+import { db } from "../firebase.js";
+import { border } from '../text.jsx';
+function Busines(){
+    const [count, setCount] = useState(0)
+    const [slides2, setSlides] = useState([]);
+    useEffect(() => {
+    const fetchSlides = async () => {
+      const snapshot = await getDocs(collection(db, "slides2"));
+
+      const slidesData = snapshot.docs.map(doc => ({
+        id: doc.id,
+        ...doc.data()
+      }));
+
+      setSlides(slidesData);
+    };
+
+    fetchSlides();
+  }, []);
+    return(
+       <> <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+      <header>
+        <div id="h1">
+            <div id="mas1h">
+              <div className="h11" id='h111'>
+                <p>Private Clients</p>
+              </div>
+              <div className="h11">
+                <p>Business</p>
+              </div>
+              <div className="h11" id=''>
+                <div className="logo">
+                  <i className="fa-solid fa-basket-shopping"></i>
+                </div>
+                <div className="textheader">
+                  <p>E-shop</p>
+                </div>
+                </div> 
+              </div>
+            <div id="mas2h">
+              <div className="h21" id='h2222'>
+                <i className="fa-solid fa-magnifying-glass"></i>
+              </div>
+              <div className="h21">
+                <p>Հայ</p>
+              </div>
+              <div className="h21">
+                <p>Рус</p>
+              </div>
+              <div className="h21">
+                <p>Eng</p>
+              </div>
+              <div className="h21" id='h222' >
+                <i className="fa-solid fa-circle-user"></i>
+                <p>Personal account</p>
+              </div>
+            </div>
+        </div>
+        <div id="h2">
+          <div id="mas2i1">
+            <div  className="imglogo"></div>
+            <div className="h22">
+              <p>Tariffs</p>
+            </div>
+            <div className="h22">
+              <p>Internet</p>
+            </div>
+            <div className="h22">
+              <p>Services</p>
+            </div>
+            <div className="h22">
+              <p>Roaming</p>
+            </div>
+            <div className="h22">
+              <p>Online shop</p>
+            </div>
+            <div className="h22">
+              <p>Offers</p>
+            </div>
+            <div className="h22">
+              <p>Help</p>
+            </div>
+          </div>
+          <div id="mas2i2">
+            <i className="fa-regular fa-envelope"></i>
+            <p>Payments</p>
+          </div>
+        </div>
+      </header>
+      <div id="main">
+  <Swiper
+    modules={[Navigation, Pagination, Autoplay]}
+    spaceBetween={0}
+    slidesPerView={1}
+    navigation={true}
+    pagination={{ clickable: true }}
+    autoplay={{ delay: 4000, disableOnInteraction: false }}
+    style={{ width: "100%", height: "500px" }}
+  >
+    {slides2.map((slide, index) => (
+      <SwiperSlide key={index}>
+        {index === 1 ? (
+          <div
+            style={{
+              display: "flex",
+              width: "100%",
+              height: "100%",
+              backgroundColor: "#02273a",
+              alignItems: "center",
+            }}
+          >
+            <div
+              style={{
+                width: "50%",
+                display: "flex",
+                flexDirection: "column",
+                justifyContent: "center",
+                alignItems: "flex-start",
+                paddingLeft: "10%",
+                paddingRight: "5%",
+                boxSizing: "border-box",
+                color: "white",
+              }}
+            >
+              <h1 className="sliderh1">{slide.title}</h1>
+              <p className="sliderp1">{slide.text}</p>
+              <button className="sliderbutton1">slide.title</button>
+            </div>
+
+            <div
+                style={{
+                  width: "50%",
+                  height: "100%",
+                  backgroundImage: `url(${slide.imgsrc})`,
+                  backgroundSize: "contain",
+                  backgroundRepeat: "no-repeat",
+                  backgroundPosition: "center"
+                }}
+              />
+            </div>
+        ) : (
+          <div
+            style={{
+              display: "flex",
+              width: "100%",
+              height: "100%",
+              backgroundColor: "#02273a",
+              alignItems: "center",
+            }}
+          >
+            <div
+              style={{
+                width: "50%",
+                display: "flex",
+                flexDirection: "column",
+                justifyContent: "center",
+                alignItems: "flex-start",
+                paddingLeft: "10%",
+                paddingRight: "5%",
+                boxSizing: "border-box",
+                color: "white",
+              }}
+            >
+              <h1 className="sliderh1">{slide.title}</h1>
+
+              <ul>
+                <li className="sliderp1">{slide.text1}</li>
+                <li className="sliderp1">{slide.text2}</li>
+                <li className="sliderp1">{slide.text3}</li>
+              </ul>
+
+              <button className="sliderbutton1">Read More</button>
+            </div>
+
+            <div
+                style={{
+                  width: "50%",
+                  height: "100%",
+                  backgroundImage: `url(${slide.imgsrc})`,
+                  backgroundSize: "contain",
+                  backgroundRepeat: "no-repeat",
+                  backgroundPosition: "center",
+                }}
+              />
+            </div>
+
+        )}
+      </SwiperSlide>
+    ))}
+  </Swiper>
+</div>
+<h1 style={{marginLeft:"10%",marginTop:"100px"}}>Mobile Tariffs</h1>
+<div id="mas3">
+  <div style={{width:"300px",height:"100%",color:"white",backgroundColor:"#383e44",display:"flex",flexDirection:"column",justifyContent:"space-around",alignItems:"center",marginLeft:"10px",borderRadius:"6px"}}>
+        <div style={{width:"100%",height:"100px", color:"white",display:"flex",justifyContent:"center",alignItems:"center",flexDirection:"column"
+        }}>
+          <h1 style={{paddingTop:"10px"}}>SMART BUSINES</h1>
+          <h1 style={{marginTop:"20px"}}>Create Your Tariff</h1>
+        </div>
+        <button style={{width:"60%", height:"50px",backgroundColor:"red",color:"white",border:"1px,solid,red",borderRadius:"30px",marginTop:"20px"}}>
+          Join
+        </button>
+      </div>
+    {border(3700,"40GB",1500,60,1500)}
+   { border(5200,"Unlimited",3500,110,3500)}
+    {border(8200,"Unlimited",6000,110,6000)}
+  </div>
+  <div id="gic">
+    <div className="gic"></div>
+        <a href="" id='gcayinteqst'>See more</a>
+  </div>
+      <div id="mas2">
+        <div id="mas2i1i1" className='mas2div'>
+          <div className="div211">
+            <h1>Corporate Network</h1>
+            <p>Reliable information exchange system</p>
+            <div className="slaq">
+              <p >Read more</p>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+            
+          </div>
+          <div className="2div2" id='mas2inkar1'></div>
+        </div>
+        <div id="mas2i2i1" className='mas2div'>
+          <div className="div211">
+            <h1>Mobile ID</h1>
+            <p>Payments and identification using mobile phone</p>
+            <div className="slaq">
+              <p >Read more</p>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </div>
+          <div className="2div2" id='mas2inkar2'></div>
+        </div>
+        <div id="mas2i3i1" className='mas2div'>
+          <div className="div211">
+            <h1>M2M solutions</h1>
+            <p>Reliable data transfer</p>
+            <div className="slaq">
+              <p >Read more</p>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </div>
+          <div className="2div2" id='mas2inkar3'></div>
+        </div>
+        <div id="mas2i4i1" className='mas2div'>
+          <div className="div211">
+            <h1>SMS-info</h1>
+            <p>Bulk messaging serviceV</p>
+            <div className="slaq">
+              <p >Read more</p>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </div>
+          <div className="2div2" id='mas2inkar4'></div>
+        </div>
+      </div>
+    </>
+    
+    )   
+}
+export default Busines

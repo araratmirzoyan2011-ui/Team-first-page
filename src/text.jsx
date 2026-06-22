@@ -204,3 +204,37 @@ export let obj=[
       bgImage: "https://www.telecomarmenia.am/images/advanced_slider/2/17494512279093.jpeg"
     }
   ];
+
+
+  export function border(num,num1,num2,num3,num4) {
+    return(
+      <div style={{width:"300px",height:"100%",borderTop:"4px solid #183e5d",color:"#0b1d2d",display:"flex",flexDirection:"column",justifyContent:"space-around",alignItems:"center",marginLeft:"10px",borderRadius:"6px" ,fontSize:"20px"}}>
+        <div style={{width:"100%",height:"100px", color:"#0b1d2d",backgroundColor:"white",display:"flex",justifyContent:"center",alignItems:"center",flexDirection:"column",fontSize:"20px"
+        }}>
+          <h1 style={{paddingTop:"10px"}}>PRO</h1>
+          <h1>{num}</h1>
+        </div>
+        <div style={{display:"flex",marginTop:"30px"}}>
+          <img src="https://www.telecomarmenia.am/files/icons/1/16509740618025/56x56.png" width={"40px"} height={"40px"}></img>
+          <p>{num1}</p>
+        </div>
+        <div style={{display:"flex",marginTop:"30px"}}>
+          <img src="https://www.telecomarmenia.am/files/icons/1/16510708980018/56x56.png" width={"40px"} height={"40px"}></img>
+          <p >{num2} min</p>
+        </div>
+        <div style={{display:"flex",marginTop:"30px"}}>
+          <img src="https://www.telecomarmenia.am/files/icons/1/16510708352906/56x56.png" width={"40px"} height={"40px"}></img>
+          <p>{num3} chanells</p>
+        </div>
+        <div style={{display:"flex",marginTop:"30px"}}>
+          <img src="https://www.telecomarmenia.am/files/icons/1/16510702991504/56x56.png" width={"40px"} height={"40px"}></img>
+          <p>{num4} sms</p>
+        </div>
+        <button style={{width:"60%", height:"50px",backgroundColor:"white",color:"red",border:"1px,solid,red",borderRadius:"30px"}}>
+          Read more
+        </button>
+      </div>
+    )
+    
+  }
+  
